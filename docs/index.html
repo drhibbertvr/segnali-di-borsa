@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segnali di Borsa</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="vendor/chart.umd.min.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">📈 Segnali di Borsa</a>
+  <nav>
+    <a href="#/" data-nav="home">Panoramica</a>
+    <a href="#/mercati" data-nav="mercati">Mercati</a>
+    <a href="#/watchlist" data-nav="watchlist">Watchlist</a>
+    <a href="#/notizie" data-nav="notizie">Notizie</a>
+    <a href="#/metodo" data-nav="metodo">Come funziona</a>
+  </nav>
+  <span id="updated" class="muted small"></span>
+</header>
+<div id="demo-banner" class="banner warn" hidden>Stai vedendo <b>dati di esempio inventati</b>, solo per provare l'interfaccia. Non usarli per decidere nulla.</div>
+<main id="app"><p class="muted">Caricamento…</p></main>
+<footer class="muted small">
+  Segnali informativi calcolati automaticamente da prezzi e notizie pubbliche. Non sono consulenza finanziaria
+  né una previsione certa: i mercati possono muoversi in modo imprevedibile e i risultati passati non garantiscono quelli futuri.
+  L'app non esegue operazioni.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
