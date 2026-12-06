@@ -2,8 +2,7 @@
 name: Aggiorna segnali
 on:
   schedule:
-    - cron: "15 7-21 * * 1-5"   # ogni ora, lun-ven, 7:15-21:15 UTC
-    - cron: "0 12 * * 0,6"      # una volta nel weekend (crypto)
+    - cron: "15 7-21 * * *"     # ogni ora, tutti i giorni (weekend compreso), 7:15-21:15 UTC
   workflow_dispatch:
 permissions:
   contents: write

@@ -39,7 +39,7 @@ Per provare solo l'interfaccia con dati inventati: `python pipeline/run.py --dem
 ## Metterla online gratis (in futuro)
 
 Il file `.github/workflows/update.yml` è già pronto: caricando il progetto su GitHub,
-i dati si aggiornano da soli ogni ora nei giorni di borsa e la cartella `docs/` può essere
+i dati si aggiornano da soli ogni ora, tutti i giorni e la cartella `docs/` può essere
 pubblicata con GitHub Pages (repository pubblico) o Cloudflare Pages (anche privato).
 
 ## Struttura
